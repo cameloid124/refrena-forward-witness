@@ -1,0 +1,319 @@
+{
+  "active_pit_month_ms": 1733011200000,
+  "bindings": {
+    "code": "0bcfcc6537a91770b320017ba33bc7cdea9af0d0aa5fce559c461cb2e207071d",
+    "config": "2bd6597d4e8f7e16913955a81a17908bcfcd7a068dcfdf2d7c476e779329d4a5",
+    "environment": "85a5f0f5ef66206689ebe3f929a1e4c962b3ca4a058d9b7e4742bbd9d69d6299",
+    "grid": "29b3e67b14590fdcf47b4b3b706a57e22e553432ca35ea69c8cae9498ca25fc6",
+    "model": "a017b912939269eca2e3179b2e66bf6cce22ad474ed0243bb4d483c64b6baf0d",
+    "runner": "7c4b00e0f949c21e2f941b6a3f37dca51ccf7f54a13aa6f7b05cbb06964710fa"
+  },
+  "board": "refrena_s0_v1",
+  "model_name": "S0",
+  "roster_panel_source": "top50",
+  "symbol_specs": [
+    {
+      "pair": "AAVEUSD",
+      "symbol": "kraken:AAVEUSD",
+      "venue": "kraken_spot"
+    },
+    {
+      "pair": "ADAUSD",
+      "symbol": "kraken:ADAUSD",
+      "venue": "kraken_spot"
+    },
+    {
+      "pair": "AKTUSD",
+      "symbol": "kraken:AKTUSD",
+      "venue": "kraken_spot"
+    },
+    {
+      "pair": "ALGOUSD",
+      "symbol": "kraken:ALGOUSD",
+      "venue": "kraken_spot"
+    },
+    {
+      "pair": "APTUSD",
+      "symbol": "kraken:APTUSD",
+      "venue": "kraken_spot"
+    },
+    {
+      "pair": "AVAXUSD",
+      "symbol": "kraken:AVAXUSD",
+      "venue": "kraken_spot"
+    },
+    {
+      "pair": "BCHUSD",
+      "symbol": "kraken:BCHUSD",
+      "venue": "kraken_spot"
+    },
+    {
+      "pair": "FETUSD",
+      "symbol": "kraken:FETUSD",
+      "venue": "kraken_spot"
+    },
+    {
+      "pair": "FTMUSD",
+      "symbol": "kraken:FTMUSD",
+      "venue": "kraken_spot"
+    },
+    {
+      "pair": "GALAUSD",
+      "symbol": "kraken:GALAUSD",
+      "venue": "kraken_spot"
+    },
+    {
+      "pair": "ICPUSD",
+      "symbol": "kraken:ICPUSD",
+      "venue": "kraken_spot"
+    },
+    {
+      "pair": "MOGUSD",
+      "symbol": "kraken:MOGUSD",
+      "venue": "kraken_spot"
+    },
+    {
+      "pair": "NEARUSD",
+      "symbol": "kraken:NEARUSD",
+      "venue": "kraken_spot"
+    },
+    {
+      "pair": "RENDERUSD",
+      "symbol": "kraken:RENDERUSD",
+      "venue": "kraken_spot"
+    },
+    {
+      "pair": "RUNEUSD",
+      "symbol": "kraken:RUNEUSD",
+      "venue": "kraken_spot"
+    },
+    {
+      "pair": "SANDUSD",
+      "symbol": "kraken:SANDUSD",
+      "venue": "kraken_spot"
+    },
+    {
+      "pair": "SEIUSD",
+      "symbol": "kraken:SEIUSD",
+      "venue": "kraken_spot"
+    },
+    {
+      "pair": "SHIBUSD",
+      "symbol": "kraken:SHIBUSD",
+      "venue": "kraken_spot"
+    },
+    {
+      "pair": "STXUSD",
+      "symbol": "kraken:STXUSD",
+      "venue": "kraken_spot"
+    },
+    {
+      "pair": "SUIUSD",
+      "symbol": "kraken:SUIUSD",
+      "venue": "kraken_spot"
+    },
+    {
+      "pair": "TAOUSD",
+      "symbol": "kraken:TAOUSD",
+      "venue": "kraken_spot"
+    },
+    {
+      "pair": "TIAUSD",
+      "symbol": "kraken:TIAUSD",
+      "venue": "kraken_spot"
+    },
+    {
+      "pair": "TRXUSD",
+      "symbol": "kraken:TRXUSD",
+      "venue": "kraken_spot"
+    },
+    {
+      "pair": "XLMUSD",
+      "symbol": "kraken:XLMUSD",
+      "venue": "kraken_spot"
+    },
+    {
+      "pair": "XMRUSDT",
+      "symbol": "kraken:XMRUSDT",
+      "venue": "kraken_spot"
+    },
+    {
+      "pair": "XRPUSD",
+      "symbol": "kraken:XRPUSD",
+      "venue": "kraken_spot"
+    },
+    {
+      "pair": "XTZUSD",
+      "symbol": "kraken:XTZUSD",
+      "venue": "kraken_spot"
+    },
+    {
+      "pair": "PF_ARBUSD",
+      "symbol": "kraken_futures:PF_ARBUSD",
+      "venue": "kraken_futures"
+    },
+    {
+      "pair": "PF_ATOMUSD",
+      "symbol": "kraken_futures:PF_ATOMUSD",
+      "venue": "kraken_futures"
+    },
+    {
+      "pair": "PF_BNBUSD",
+      "symbol": "kraken_futures:PF_BNBUSD",
+      "venue": "kraken_futures"
+    },
+    {
+      "pair": "PF_BONKUSD",
+      "symbol": "kraken_futures:PF_BONKUSD",
+      "venue": "kraken_futures"
+    },
+    {
+      "pair": "PF_CRVUSD",
+      "symbol": "kraken_futures:PF_CRVUSD",
+      "venue": "kraken_futures"
+    },
+    {
+      "pair": "PF_DOGEUSD",
+      "symbol": "kraken_futures:PF_DOGEUSD",
+      "venue": "kraken_futures"
+    },
+    {
+      "pair": "PF_DOTUSD",
+      "symbol": "kraken_futures:PF_DOTUSD",
+      "venue": "kraken_futures"
+    },
+    {
+      "pair": "PF_EOSUSD",
+      "symbol": "kraken_futures:PF_EOSUSD",
+      "venue": "kraken_futures"
+    },
+    {
+      "pair": "PF_ETHUSD",
+      "symbol": "kraken_futures:PF_ETHUSD",
+      "venue": "kraken_futures"
+    },
+    {
+      "pair": "PF_FILUSD",
+      "symbol": "kraken_futures:PF_FILUSD",
+      "venue": "kraken_futures"
+    },
+    {
+      "pair": "PF_GOATUSD",
+      "symbol": "kraken_futures:PF_GOATUSD",
+      "venue": "kraken_futures"
+    },
+    {
+      "pair": "PF_HBARUSD",
+      "symbol": "kraken_futures:PF_HBARUSD",
+      "venue": "kraken_futures"
+    },
+    {
+      "pair": "PF_INJUSD",
+      "symbol": "kraken_futures:PF_INJUSD",
+      "venue": "kraken_futures"
+    },
+    {
+      "pair": "PF_LINKUSD",
+      "symbol": "kraken_futures:PF_LINKUSD",
+      "venue": "kraken_futures"
+    },
+    {
+      "pair": "PF_LTCUSD",
+      "symbol": "kraken_futures:PF_LTCUSD",
+      "venue": "kraken_futures"
+    },
+    {
+      "pair": "PF_MOODENGUSD",
+      "symbol": "kraken_futures:PF_MOODENGUSD",
+      "venue": "kraken_futures"
+    },
+    {
+      "pair": "PF_PEPEUSD",
+      "symbol": "kraken_futures:PF_PEPEUSD",
+      "venue": "kraken_futures"
+    },
+    {
+      "pair": "PF_POPCATUSD",
+      "symbol": "kraken_futures:PF_POPCATUSD",
+      "venue": "kraken_futures"
+    },
+    {
+      "pair": "PF_SOLUSD",
+      "symbol": "kraken_futures:PF_SOLUSD",
+      "venue": "kraken_futures"
+    },
+    {
+      "pair": "PF_UNIUSD",
+      "symbol": "kraken_futures:PF_UNIUSD",
+      "venue": "kraken_futures"
+    },
+    {
+      "pair": "PF_WIFUSD",
+      "symbol": "kraken_futures:PF_WIFUSD",
+      "venue": "kraken_futures"
+    },
+    {
+      "pair": "PF_WLDUSD",
+      "symbol": "kraken_futures:PF_WLDUSD",
+      "venue": "kraken_futures"
+    },
+    {
+      "pair": "PF_XBTUSD",
+      "symbol": "kraken_futures:PF_XBTUSD",
+      "venue": "kraken_futures"
+    }
+  ],
+  "symbol_specs_sha256": "f9705a4456913ebe4d502d976d4c8e8d81a8a20bbaecc41926c27eeedada5f5f",
+  "symbols": [
+    "kraken:AAVEUSD",
+    "kraken:ADAUSD",
+    "kraken:AKTUSD",
+    "kraken:ALGOUSD",
+    "kraken:APTUSD",
+    "kraken:AVAXUSD",
+    "kraken:BCHUSD",
+    "kraken:FETUSD",
+    "kraken:FTMUSD",
+    "kraken:GALAUSD",
+    "kraken:ICPUSD",
+    "kraken:MOGUSD",
+    "kraken:NEARUSD",
+    "kraken:RENDERUSD",
+    "kraken:RUNEUSD",
+    "kraken:SANDUSD",
+    "kraken:SEIUSD",
+    "kraken:SHIBUSD",
+    "kraken:STXUSD",
+    "kraken:SUIUSD",
+    "kraken:TAOUSD",
+    "kraken:TIAUSD",
+    "kraken:TRXUSD",
+    "kraken:XLMUSD",
+    "kraken:XMRUSDT",
+    "kraken:XRPUSD",
+    "kraken:XTZUSD",
+    "kraken_futures:PF_ARBUSD",
+    "kraken_futures:PF_ATOMUSD",
+    "kraken_futures:PF_BNBUSD",
+    "kraken_futures:PF_BONKUSD",
+    "kraken_futures:PF_CRVUSD",
+    "kraken_futures:PF_DOGEUSD",
+    "kraken_futures:PF_DOTUSD",
+    "kraken_futures:PF_EOSUSD",
+    "kraken_futures:PF_ETHUSD",
+    "kraken_futures:PF_FILUSD",
+    "kraken_futures:PF_GOATUSD",
+    "kraken_futures:PF_HBARUSD",
+    "kraken_futures:PF_INJUSD",
+    "kraken_futures:PF_LINKUSD",
+    "kraken_futures:PF_LTCUSD",
+    "kraken_futures:PF_MOODENGUSD",
+    "kraken_futures:PF_PEPEUSD",
+    "kraken_futures:PF_POPCATUSD",
+    "kraken_futures:PF_SOLUSD",
+    "kraken_futures:PF_UNIUSD",
+    "kraken_futures:PF_WIFUSD",
+    "kraken_futures:PF_WLDUSD",
+    "kraken_futures:PF_XBTUSD"
+  ]
+}

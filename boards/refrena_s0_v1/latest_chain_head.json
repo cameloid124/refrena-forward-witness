@@ -1,0 +1,10 @@
+{
+  "entry_sha256": "08df85c2a2e5b5716eddd7f981433a26cb1365a9657afd7a98e840ee85f1d2d5",
+  "epoch": 1,
+  "key": "epoch:1",
+  "kind": "startup",
+  "origin_ms": 1797685200000,
+  "sealed_at_ms": 1797685240438,
+  "seq": 1,
+  "witness_state": "on_time"
+}
