@@ -1,12 +1,12 @@
 {
   "active_pit_month_ms": 1733011200000,
   "bindings": {
-    "code": "0bcfcc6537a91770b320017ba33bc7cdea9af0d0aa5fce559c461cb2e207071d",
-    "config": "2bd6597d4e8f7e16913955a81a17908bcfcd7a068dcfdf2d7c476e779329d4a5",
+    "code": "64d69008996793bd2de0da298c14c0dadc576f19ea7cdfa976a3c4303555f25d",
+    "config": "38473d071b3de520abe7b3ced3d41b67b5f4da1c6264aa831e796736bd2488fd",
     "environment": "85a5f0f5ef66206689ebe3f929a1e4c962b3ca4a058d9b7e4742bbd9d69d6299",
     "grid": "29b3e67b14590fdcf47b4b3b706a57e22e553432ca35ea69c8cae9498ca25fc6",
-    "model": "a017b912939269eca2e3179b2e66bf6cce22ad474ed0243bb4d483c64b6baf0d",
-    "runner": "7c4b00e0f949c21e2f941b6a3f37dca51ccf7f54a13aa6f7b05cbb06964710fa"
+    "model": "e7a1e9eef7c9c20541e711ba6f40ee70a7edc796d8e6bd6aaabe3224b0516266",
+    "runner": "d75d2d2b6ea944d4e30f25a13316f27040a874758feac3a4b4de4b7f19223376"
   },
   "board": "refrena_s0_v1",
   "model_name": "S0",
