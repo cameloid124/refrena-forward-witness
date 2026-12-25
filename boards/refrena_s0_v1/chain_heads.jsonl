@@ -3,3 +3,4 @@
 {"entry_sha256":"6925386b8814fbbe8d8cad34b73f98f593f96d49cac4cef967338d9b816626e0","epoch":1,"key":"2026-12-21","kind":"daily","origin_ms":1797811200000,"sealed_at_ms":1797811238333,"seq":36,"witness_state":"on_time"}
 {"entry_sha256":"aac22d5f3e959d4d0cb280afaf2abe5ed44e874a463db488975ae7dbb062ff0e","epoch":2,"key":"epoch:2","kind":"startup","origin_ms":1798099200000,"sealed_at_ms":1798099240947,"seq":116,"witness_state":"on_time"}
 {"entry_sha256":"aac22d5f3e959d4d0cb280afaf2abe5ed44e874a463db488975ae7dbb062ff0e","epoch":2,"key":"2026-12-24","kind":"daily","origin_ms":1798099200000,"sealed_at_ms":1798099240947,"seq":116,"witness_state":"on_time"}
+{"entry_sha256":"7159db6b43582137a22a7f952c706a09a2b3506f57e5b2b0b15b9e29eee2fbb6","epoch":2,"key":"2026-12-25","kind":"daily","origin_ms":1798156800000,"sealed_at_ms":1798156837679,"seq":132,"witness_state":"on_time"}
