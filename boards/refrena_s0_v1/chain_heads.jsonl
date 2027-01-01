@@ -9,3 +9,5 @@
 {"entry_sha256":"a1c853245e25d9f191ff7ab17e655ba77dad378e8819a2f06726b6a67c673fdb","epoch":2,"key":"2026-12-28","kind":"daily","origin_ms":1798416000000,"sealed_at_ms":1798416041553,"seq":204,"witness_state":"on_time"}
 {"entry_sha256":"14cc0571d3f4569e63d554f110479072f0c73d96eee14ec2886bc02c71d1bac1","epoch":2,"key":"2026-12-29","kind":"daily","origin_ms":1798502400000,"sealed_at_ms":1798502438054,"seq":228,"witness_state":"on_time"}
 {"entry_sha256":"837f5b93f86833fbbd2cf1225f91d29d28aa1fdeb053080e1798053c8e723cad","epoch":2,"key":"2026-12-30","kind":"daily","origin_ms":1798588800000,"sealed_at_ms":1798588841100,"seq":252,"witness_state":"on_time"}
+{"entry_sha256":"0a9fa4acf964b97f3a24a965b8ceb57a3457436128ce0ff5a2876c9a170c868c","epoch":2,"key":"2026-12-31","kind":"daily","origin_ms":1798675200000,"sealed_at_ms":1798675241781,"seq":276,"witness_state":"on_time"}
+{"entry_sha256":"9c262e378cef39762722514927f00d15ae40d08b569476a8edb62500f2fab610","epoch":2,"key":"2027-01-01","kind":"daily","origin_ms":1798761600000,"sealed_at_ms":1798761637928,"seq":300,"witness_state":"on_time"}
