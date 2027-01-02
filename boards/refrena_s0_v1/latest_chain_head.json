@@ -1,10 +1,10 @@
 {
-  "entry_sha256": "9c262e378cef39762722514927f00d15ae40d08b569476a8edb62500f2fab610",
+  "entry_sha256": "dd9a12e751ced1041417cf671a8b5906422967680be9bcce76bb0f5f4dfdcccd",
   "epoch": 2,
-  "key": "2027-01-01",
+  "key": "2027-01-02",
   "kind": "daily",
-  "origin_ms": 1798761600000,
-  "sealed_at_ms": 1798761637928,
-  "seq": 300,
+  "origin_ms": 1798848000000,
+  "sealed_at_ms": 1798848040861,
+  "seq": 324,
   "witness_state": "on_time"
 }
